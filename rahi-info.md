@@ -202,6 +202,10 @@ GPT-family APIs, provider-hosted LLM APIs, Groq-hosted models, local models (MLX
 
 ## OPEN SOURCE CONTRIBUTIONS
 
+### llama.cpp (ggml-org)
+- Merged 2026-12-04, PR #30523: `llama_decode` returns an error instead of aborting when a batch exceeds `n_batch` or `n_ubatch`
+- In review, PR #33026: vectorized plain-layout `CONV_2D_DW`; 3 benchmark cases, 3.3x-13.6x on x86 (Ryzen 5 8500G) and 1.5x-5.7x on ARM (Galaxy A17); output identical across 60 test shapes
+
 ### Microsoft / VibeVoice (40,000+ stars)
 - State-of-the-art voice synthesis model with emotional control
 - Contributed: package import support (PR merged, 2024)

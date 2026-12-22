@@ -222,7 +222,7 @@
   \normalsize{
     \item \textbf{JAXA Kibo Robot Programming Challenge 2025:} \textbf{1st place, Bangladesh regional}; \textbf{4th place globally};
           programmed Astrobee robots for zero-gravity navigation and AR object recognition aboard the ISS
-    \item \textbf{llama.cpp (ggml-org), open pull requests:} Vectorized the plain-layout \texttt{CONV\_2D\_DW} depthwise convolution with \texttt{ggml\_vec\_mad\_f32}, a \textbf{3.3$\times$--13.6$\times$} speedup on x86 and \textbf{1.5$\times$--5.7$\times$} on ARM across 60 test shapes, bit-identical output; and fixed oversized-batch decode aborts across \textbf{139 model architectures}
+    \item \textbf{llama.cpp (ggml-org):} \textbf{Merged} a fix that makes \texttt{llama\_decode} return an error instead of aborting the program on oversized batches (\href{https://github.com/ggml-org/llama.cpp/pull/30523}{\#30523}); in review, a vectorized plain-layout \texttt{CONV\_2D\_DW} kernel, \textbf{3.3$\times$--13.6$\times$} faster on x86 and \textbf{1.5$\times$--5.7$\times$} on ARM in benchmarks, with bit-identical output across 60 test shapes (\href{https://github.com/ggml-org/llama.cpp/pull/33026}{\#33026})
     \item \textbf{Microsoft / VibeVoice:} Contributed package-import support to a 40k+ star emotional voice-synthesis repository
     \item \textbf{Leadership:} Codeforces rating \textbf{1280} (Pupil); led RUET coding club and taught C/C++ problem-solving to first-year students; runs Rahi 404 technical YouTube channel
   }
